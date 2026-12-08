@@ -22,15 +22,3 @@ brew install megatools-stable
 ```sh
 brew install megatools-stable-extra
 ```
-
-## Install Experimental
-
-```sh
-brew install megatools-experimental
-```
-
-## Install Experimental Extra
-
-```sh
-brew install megatools-experimental-extra
-```
