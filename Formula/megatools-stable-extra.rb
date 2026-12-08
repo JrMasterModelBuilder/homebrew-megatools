@@ -24,8 +24,6 @@ class MegatoolsStableExtra < Formula
   end
 
   conflicts_with "megatools", because: "homebrew version"
-  conflicts_with "megatools-experimental", because: "experimental version"
-  conflicts_with "megatools-experimental-extra", because: "experimental extra version"
   conflicts_with "megatools-stable", because: "stable version"
 
   def install

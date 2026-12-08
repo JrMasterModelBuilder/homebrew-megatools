@@ -21,8 +21,6 @@ jobs:
         name:
           - megatools-stable
           - megatools-stable-extra
-          - megatools-experimental
-          - megatools-experimental-extra
 
     name: ${{ matrix.host }} ${{ matrix.name }}
 
