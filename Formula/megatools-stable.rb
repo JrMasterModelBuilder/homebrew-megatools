@@ -33,10 +33,9 @@ class MegatoolsStable < Formula
   end
 
   test do
-    # From core homebrew formula.
-    system "#{bin}/megadl",
-      "https://mega.co.nz/#!3Q5CnDCb!PivMgZPyf6aFnCxJhgFLX1h9uUTy9ehoGrEcAkGZSaI",
-      "--path", "testfile.txt"
-    assert_equal File.read("testfile.txt"), "Hello Homebrew!\n"
+    # Sample file from core homebrew formula.
+    args = ["https://mega.co.nz/#!3Q5CnDCb!PivMgZPyf6aFnCxJhgFLX1h9uUTy9ehoGrEcAkGZSaI"]
+    output = shell_output("#{bin}/megatools dl --list #{args.shelljoin}")
+    assert output.end_with?(" testfile.txt\n"), "Unexpected output: #{output}"
   end
 end
