@@ -15,6 +15,7 @@ megatools-1.11.3.20250401.tar.gz
 megatools-1.11.4.20250411.tar.gz
 megatools-1.11.5.20250706.tar.gz
 megatools-1.12.2.20261116.tar.gz
+megatools-1.12.3.20261204.tar.gz
 '
 expnames='megatools-[a-zA-Z0-9._-]*\.tar\.gz'
 exptitle='Index of /builds/'
