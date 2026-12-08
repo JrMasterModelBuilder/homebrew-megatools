@@ -14,8 +14,9 @@ class MegatoolsStableExtra < Formula
   depends_on "meson" => :build
   depends_on "ninja" => :build
   depends_on "pkgconf" => :build
+
   depends_on "glib"
-  depends_on "openssl@3"
+  depends_on "openssl@4"
 
   uses_from_macos "curl", since: :ventura
 
